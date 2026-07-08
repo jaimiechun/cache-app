@@ -1,0 +1,625 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0909628572172C386E9D98CF /* PersistenceController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 37E009B9B76D4644429B64B3 /* PersistenceController.swift */; };
+		18A9B8853A26BFF6339E5AF8 /* ShareViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7E9F61AF54DCB1C08BF52E13 /* ShareViewController.swift */; };
+		238A81186A70173E04E388FA /* PlanDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 023083E92525F851FF455B86 /* PlanDetailView.swift */; };
+		25D1D3D41CCBAA742E23EBD0 /* CaptureSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = D47290646DB8D0011F3427BE /* CaptureSheet.swift */; };
+		39070E37F40F8E70F9261259 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2FF92C9A1A58E1CC3961F8B2 /* RootView.swift */; };
+		406071618D468921ACBAED62 /* RainCheckApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF641460B6829E3A24D4D005 /* RainCheckApp.swift */; };
+		5452EF0A174F5C024E6A9454 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DC09126C27346FABFB049A13 /* HomeView.swift */; };
+		5463301609EBC54DF73A00F7 /* Model.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2CD8C95C89D018637126EF1E /* Model.swift */; };
+		6A807902B708567E934EDFA6 /* ShareExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = B5F1FB8C71F48A9263EC008E /* ShareExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		7A0BBE1F75B2D7C539B884A2 /* PersistenceController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 37E009B9B76D4644429B64B3 /* PersistenceController.swift */; };
+		95197B00D71C00B3451C1888 /* QuickAddView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BDAA23FDF4B794B3EB77D5A0 /* QuickAddView.swift */; };
+		99BDA08E593F24865A92EA9D /* RainCheckKit in Frameworks */ = {isa = PBXBuildFile; productRef = BDDE4FF7A05CF774783E1CEC /* RainCheckKit */; };
+		A3DB7B56DF48738B15D92053 /* CircleDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = ECA3B09E864EC1C2937FAE08 /* CircleDetailView.swift */; };
+		A9B6B2EA6DB5C583F629AA5F /* SampleData.swift in Sources */ = {isa = PBXBuildFile; fileRef = F70FAB28ECD26A068B185C75 /* SampleData.swift */; };
+		B6E68BB872C5BB1FF883590D /* ClipboardWatcher.swift in Sources */ = {isa = PBXBuildFile; fileRef = B57CBE76CE962339656FAF3E /* ClipboardWatcher.swift */; };
+		CFD8C66F23D2ABCB11D90341 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 49FBCD588BFE60CC8556E0DD /* OnboardingView.swift */; };
+		D29D3F21F2EB6DA6CC3D1DBE /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = BE485F6BA4DCD3A1B119F124 /* Theme.swift */; };
+		D46312ED27F4B24A883F05F6 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = BE485F6BA4DCD3A1B119F124 /* Theme.swift */; };
+		DE6650AAD1FF87B59CE60732 /* Components.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1FC9B4AA2AE86DB18461CC32 /* Components.swift */; };
+		DEB4ABFF9D0912003679B20F /* RainCheckKit in Frameworks */ = {isa = PBXBuildFile; productRef = 4E0A97D69A73B860C45327B8 /* RainCheckKit */; };
+		DFE68314AE907E57104DE53F /* Components.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1FC9B4AA2AE86DB18461CC32 /* Components.swift */; };
+		F254047CC93E1DDA91CF6A96 /* Model.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2CD8C95C89D018637126EF1E /* Model.swift */; };
+		FF6942C9B79783FF5EF6624B /* CloudSharingSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 48E72DB9AD504F825E219775 /* CloudSharingSheet.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		ADE440DCF128CF9AF8A7258B /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = B66FEC8B9FFEBAD8EE750A16 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 3418A6C926D50327B200B716;
+			remoteInfo = ShareExtension;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		7300C7FF5B022654CA1A4B92 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				6A807902B708567E934EDFA6 /* ShareExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		023083E92525F851FF455B86 /* PlanDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlanDetailView.swift; sourceTree = "<group>"; };
+		1FC9B4AA2AE86DB18461CC32 /* Components.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Components.swift; sourceTree = "<group>"; };
+		2CD8C95C89D018637126EF1E /* Model.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Model.swift; sourceTree = "<group>"; };
+		2FF112BF951C23275D1D3DDC /* RainCheckKit */ = {isa = PBXFileReference; lastKnownFileType = folder; name = RainCheckKit; path = RainCheckKit; sourceTree = SOURCE_ROOT; };
+		2FF92C9A1A58E1CC3961F8B2 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		37E009B9B76D4644429B64B3 /* PersistenceController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersistenceController.swift; sourceTree = "<group>"; };
+		48E72DB9AD504F825E219775 /* CloudSharingSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CloudSharingSheet.swift; sourceTree = "<group>"; };
+		49FBCD588BFE60CC8556E0DD /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		7E9F61AF54DCB1C08BF52E13 /* ShareViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShareViewController.swift; sourceTree = "<group>"; };
+		AF641460B6829E3A24D4D005 /* RainCheckApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RainCheckApp.swift; sourceTree = "<group>"; };
+		B57CBE76CE962339656FAF3E /* ClipboardWatcher.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClipboardWatcher.swift; sourceTree = "<group>"; };
+		B5F1FB8C71F48A9263EC008E /* ShareExtension.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = ShareExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		BDAA23FDF4B794B3EB77D5A0 /* QuickAddView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuickAddView.swift; sourceTree = "<group>"; };
+		BE485F6BA4DCD3A1B119F124 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		D47290646DB8D0011F3427BE /* CaptureSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CaptureSheet.swift; sourceTree = "<group>"; };
+		DC09126C27346FABFB049A13 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		ECA3B09E864EC1C2937FAE08 /* CircleDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CircleDetailView.swift; sourceTree = "<group>"; };
+		ED09BF2E7FA76326474BF274 /* RainCheck.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = RainCheck.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		F70FAB28ECD26A068B185C75 /* SampleData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SampleData.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		53C8C6B8AA34DBD23FF168F8 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				99BDA08E593F24865A92EA9D /* RainCheckKit in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FE7848BDC1AA5C7E621C82C8 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DEB4ABFF9D0912003679B20F /* RainCheckKit in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		1304CA938E2AF966DA2D5FBA /* Sharing */ = {
+			isa = PBXGroup;
+			children = (
+				48E72DB9AD504F825E219775 /* CloudSharingSheet.swift */,
+			);
+			path = Sharing;
+			sourceTree = "<group>";
+		};
+		1A4631FFB2864D720206C7BF /* AddPlan */ = {
+			isa = PBXGroup;
+			children = (
+				BDAA23FDF4B794B3EB77D5A0 /* QuickAddView.swift */,
+			);
+			path = AddPlan;
+			sourceTree = "<group>";
+		};
+		20442AD0519E84642F80A282 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				5545563A114896514EFA6FE4 /* DesignSystem */,
+				45A757638D762EE8905516AD /* Persistence */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		26949EFBEF6F4BE23A282940 /* Home */ = {
+			isa = PBXGroup;
+			children = (
+				DC09126C27346FABFB049A13 /* HomeView.swift */,
+			);
+			path = Home;
+			sourceTree = "<group>";
+		};
+		45A757638D762EE8905516AD /* Persistence */ = {
+			isa = PBXGroup;
+			children = (
+				2CD8C95C89D018637126EF1E /* Model.swift */,
+				37E009B9B76D4644429B64B3 /* PersistenceController.swift */,
+			);
+			path = Persistence;
+			sourceTree = "<group>";
+		};
+		476ABC5814AEC0124C028ECD /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				ED09BF2E7FA76326474BF274 /* RainCheck.app */,
+				B5F1FB8C71F48A9263EC008E /* ShareExtension.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		4AFA1B2CB18420F591841F78 /* Capture */ = {
+			isa = PBXGroup;
+			children = (
+				B57CBE76CE962339656FAF3E /* ClipboardWatcher.swift */,
+			);
+			path = Capture;
+			sourceTree = "<group>";
+		};
+		5545563A114896514EFA6FE4 /* DesignSystem */ = {
+			isa = PBXGroup;
+			children = (
+				1FC9B4AA2AE86DB18461CC32 /* Components.swift */,
+				BE485F6BA4DCD3A1B119F124 /* Theme.swift */,
+			);
+			path = DesignSystem;
+			sourceTree = "<group>";
+		};
+		6628D48BC71B3D571E72DA31 = {
+			isa = PBXGroup;
+			children = (
+				D1F4ACFF4BCB10A840856B9D /* Packages */,
+				75CB7B8C79D4FE6B8FBC0D42 /* RainCheck */,
+				20442AD0519E84642F80A282 /* Shared */,
+				7C04020FBE069FD312C96F3E /* ShareExtension */,
+				476ABC5814AEC0124C028ECD /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		75CB7B8C79D4FE6B8FBC0D42 /* RainCheck */ = {
+			isa = PBXGroup;
+			children = (
+				85661F6938BAD9B9F1908334 /* App */,
+				4AFA1B2CB18420F591841F78 /* Capture */,
+				BE1FF379BA4792AD485302A2 /* Features */,
+				1304CA938E2AF966DA2D5FBA /* Sharing */,
+			);
+			path = RainCheck;
+			sourceTree = "<group>";
+		};
+		7C04020FBE069FD312C96F3E /* ShareExtension */ = {
+			isa = PBXGroup;
+			children = (
+				D47290646DB8D0011F3427BE /* CaptureSheet.swift */,
+				7E9F61AF54DCB1C08BF52E13 /* ShareViewController.swift */,
+			);
+			path = ShareExtension;
+			sourceTree = "<group>";
+		};
+		85661F6938BAD9B9F1908334 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				AF641460B6829E3A24D4D005 /* RainCheckApp.swift */,
+				2FF92C9A1A58E1CC3961F8B2 /* RootView.swift */,
+				F70FAB28ECD26A068B185C75 /* SampleData.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		A844F3E27BDF2A78EDD62D3A /* CircleDetail */ = {
+			isa = PBXGroup;
+			children = (
+				ECA3B09E864EC1C2937FAE08 /* CircleDetailView.swift */,
+			);
+			path = CircleDetail;
+			sourceTree = "<group>";
+		};
+		B25FACB2BFAB8BCFD29E58C7 /* Onboarding */ = {
+			isa = PBXGroup;
+			children = (
+				49FBCD588BFE60CC8556E0DD /* OnboardingView.swift */,
+			);
+			path = Onboarding;
+			sourceTree = "<group>";
+		};
+		BE1FF379BA4792AD485302A2 /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				1A4631FFB2864D720206C7BF /* AddPlan */,
+				A844F3E27BDF2A78EDD62D3A /* CircleDetail */,
+				26949EFBEF6F4BE23A282940 /* Home */,
+				B25FACB2BFAB8BCFD29E58C7 /* Onboarding */,
+				CE21F359510AD89833D346CE /* PlanDetail */,
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+		CE21F359510AD89833D346CE /* PlanDetail */ = {
+			isa = PBXGroup;
+			children = (
+				023083E92525F851FF455B86 /* PlanDetailView.swift */,
+			);
+			path = PlanDetail;
+			sourceTree = "<group>";
+		};
+		D1F4ACFF4BCB10A840856B9D /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				2FF112BF951C23275D1D3DDC /* RainCheckKit */,
+			);
+			name = Packages;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		3418A6C926D50327B200B716 /* ShareExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 186B0D8FAAE4754B1C4D39E4 /* Build configuration list for PBXNativeTarget "ShareExtension" */;
+			buildPhases = (
+				ABA0E62C7D710001324BA4FB /* Sources */,
+				FE7848BDC1AA5C7E621C82C8 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ShareExtension;
+			packageProductDependencies = (
+				4E0A97D69A73B860C45327B8 /* RainCheckKit */,
+			);
+			productName = ShareExtension;
+			productReference = B5F1FB8C71F48A9263EC008E /* ShareExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		A7726EC540F7306CD11D728B /* RainCheck */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 573CEF66F5BE485A4F572969 /* Build configuration list for PBXNativeTarget "RainCheck" */;
+			buildPhases = (
+				433FFA5A66F15129464CAE5B /* Sources */,
+				53C8C6B8AA34DBD23FF168F8 /* Frameworks */,
+				7300C7FF5B022654CA1A4B92 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				1C89EFD3AE9955517396169A /* PBXTargetDependency */,
+			);
+			name = RainCheck;
+			packageProductDependencies = (
+				BDDE4FF7A05CF774783E1CEC /* RainCheckKit */,
+			);
+			productName = RainCheck;
+			productReference = ED09BF2E7FA76326474BF274 /* RainCheck.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		B66FEC8B9FFEBAD8EE750A16 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					3418A6C926D50327B200B716 = {
+						ProvisioningStyle = Automatic;
+					};
+					A7726EC540F7306CD11D728B = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 3CC174EF70745294F9F7D276 /* Build configuration list for PBXProject "RainCheck" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 6628D48BC71B3D571E72DA31;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				7A88959665D3E21C7664138F /* XCLocalSwiftPackageReference "RainCheckKit" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 476ABC5814AEC0124C028ECD /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A7726EC540F7306CD11D728B /* RainCheck */,
+				3418A6C926D50327B200B716 /* ShareExtension */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		433FFA5A66F15129464CAE5B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A3DB7B56DF48738B15D92053 /* CircleDetailView.swift in Sources */,
+				B6E68BB872C5BB1FF883590D /* ClipboardWatcher.swift in Sources */,
+				FF6942C9B79783FF5EF6624B /* CloudSharingSheet.swift in Sources */,
+				DFE68314AE907E57104DE53F /* Components.swift in Sources */,
+				5452EF0A174F5C024E6A9454 /* HomeView.swift in Sources */,
+				F254047CC93E1DDA91CF6A96 /* Model.swift in Sources */,
+				CFD8C66F23D2ABCB11D90341 /* OnboardingView.swift in Sources */,
+				7A0BBE1F75B2D7C539B884A2 /* PersistenceController.swift in Sources */,
+				238A81186A70173E04E388FA /* PlanDetailView.swift in Sources */,
+				95197B00D71C00B3451C1888 /* QuickAddView.swift in Sources */,
+				406071618D468921ACBAED62 /* RainCheckApp.swift in Sources */,
+				39070E37F40F8E70F9261259 /* RootView.swift in Sources */,
+				A9B6B2EA6DB5C583F629AA5F /* SampleData.swift in Sources */,
+				D29D3F21F2EB6DA6CC3D1DBE /* Theme.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		ABA0E62C7D710001324BA4FB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				25D1D3D41CCBAA742E23EBD0 /* CaptureSheet.swift in Sources */,
+				DE6650AAD1FF87B59CE60732 /* Components.swift in Sources */,
+				5463301609EBC54DF73A00F7 /* Model.swift in Sources */,
+				0909628572172C386E9D98CF /* PersistenceController.swift in Sources */,
+				18A9B8853A26BFF6339E5AF8 /* ShareViewController.swift in Sources */,
+				D46312ED27F4B24A883F05F6 /* Theme.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		1C89EFD3AE9955517396169A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 3418A6C926D50327B200B716 /* ShareExtension */;
+			targetProxy = ADE440DCF128CF9AF8A7258B /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		28349B5CE05F62054B2D4FFB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 0.1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Debug;
+		};
+		52F3ABDF842C3BE9F2E9ACFD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Config/RainCheck.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = "Config/RainCheck-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.jaimiechun.RainCheck;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		634CE4636C8327F1E8E615E4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Config/ShareExtension.entitlements;
+				INFOPLIST_FILE = "Config/ShareExtension-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.jaimiechun.ShareExtension;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		7DC2E439D9347F15EECD3807 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 0.1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Release;
+		};
+		A674D154409C5B8767641EB0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Config/RainCheck.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = "Config/RainCheck-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.jaimiechun.RainCheck;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		F40DF253AF8E3DFC7CB0857D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Config/ShareExtension.entitlements;
+				INFOPLIST_FILE = "Config/ShareExtension-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.jaimiechun.ShareExtension;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		186B0D8FAAE4754B1C4D39E4 /* Build configuration list for PBXNativeTarget "ShareExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				634CE4636C8327F1E8E615E4 /* Debug */,
+				F40DF253AF8E3DFC7CB0857D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		3CC174EF70745294F9F7D276 /* Build configuration list for PBXProject "RainCheck" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				28349B5CE05F62054B2D4FFB /* Debug */,
+				7DC2E439D9347F15EECD3807 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		573CEF66F5BE485A4F572969 /* Build configuration list for PBXNativeTarget "RainCheck" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A674D154409C5B8767641EB0 /* Debug */,
+				52F3ABDF842C3BE9F2E9ACFD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		7A88959665D3E21C7664138F /* XCLocalSwiftPackageReference "RainCheckKit" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = RainCheckKit;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		4E0A97D69A73B860C45327B8 /* RainCheckKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = RainCheckKit;
+		};
+		BDDE4FF7A05CF774783E1CEC /* RainCheckKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = RainCheckKit;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = B66FEC8B9FFEBAD8EE750A16 /* Project object */;
+}
